@@ -1,0 +1,4 @@
+flask
+pyttsx3
+PyMuPDF
+python-docx

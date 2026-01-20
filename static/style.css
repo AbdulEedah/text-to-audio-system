@@ -1,0 +1,56 @@
+body {
+    font-family: "Inter", sans-serif;
+    background: #0f172a;
+    color: #e5e7eb;
+    margin: 0;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+}
+
+form {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 10px 16px;
+    background: #6366f1;
+    border: none;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#textContainer {
+    background: #020617;
+    padding: 20px;
+    border-radius: 8px;
+    height: 400px;
+    overflow-y: auto;
+}
+
+.paragraph {
+    margin-bottom: 16px;
+}
+
+.active {
+    background: rgba(99,102,241,0.2);
+    padding: 10px;
+    border-radius: 6px;
+}
+.paragraph:hover {
+    background: rgba(99,102,241,0.1);
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
